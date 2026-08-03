@@ -21,8 +21,8 @@ Our objective is not to claim a QAPINN outperforms a classical PINN outright, bu
 | Name | Role | Contributions |
 |---|---|---|
 | Sunil Karki | _(e.g. Lead — Quantum Circuit Design & Analysis)_ | _fill in_ |
-| _Teammate 2_ | _role_ | _fill in_ |
-| _Teammate 3_ | _role_ | _fill in_ |
+| Dishant Gupta| _role_ | _fill in_ |
+| Harsha| _role_ | _fill in_ |
 
 _(Max team size for this challenge is 3 participants.)_
 
