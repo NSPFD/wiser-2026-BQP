@@ -20,7 +20,7 @@ Our objective is not to claim a QAPINN outperforms a classical PINN outright, bu
 
 | Name | Role | Contributions |
 |---|---|---|
-| Sunil Karki | _(e.g. Lead — Quantum Circuit Design & Analysis)_ | _fill in_ |
+| Sunil Karki | _(Quantum Research work & Analysis)_ | Solve the Heat equation and real CFD Problems|
 | Dishant Gupta | Coauthor | Burger equations and xai metrics |
 | _Teammate 3_ | _role_ | _fill in_ |
 
