@@ -1,11 +1,11 @@
 # WISER Summer Program 2026 — BQP Challenge
 
-## Quantum-Assisted Physics-Informed Neural Networks for Computational Fluid Dynamics
+## Analysis of Quantum-Assisted Physics-Informed Neural Networks for Computational Fluid Dynamics
 
 **Challenge partner:** BQP
 **Program:** WISER Quantum + AI Optimization Program 2026
 **Submission deadline:** August 7, 2026
-
+**Team Name**: Quantum Decoders
 ---
 
 ## 1. Project Title & Challenge Selected

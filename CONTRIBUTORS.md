@@ -2,6 +2,8 @@
 
 WISER Summer Program 2026 — BQP Challenge submission.
 
+**Team Name:** Quantum Decoders
+
 | Name              | About                              | Primary contributions |
 |-------------------|-----------------------------------|-----------------------|
 | Sunil Karki (sunilkarki249@gmail.com)| MSc Physics, Central Department of Physics Tribhuvan University, Kathmandu Nepal| Heat equation PINN/QAPINN core; Boussinesq CFD; OpenFOAM lid-driven cavity validation; research paper curation; QAPINN design methodology, entanglement topologies, measurement operators, learning study |
