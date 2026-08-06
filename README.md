@@ -18,13 +18,9 @@ Our objective is not to claim a QAPINN outperforms a classical PINN outright, bu
 
 ## 2. Team Members & Contributions
 
-| Name | Role | Contributions |
-|---|---|---|
-| Sunil Karki | _(Quantum Research work & Analysis)_ | Solve the Heat equation and real CFD Problems|
-| Dishant Gupta | Coauthor | Burger equations and xai metrics |
-| _Teammate 3_ | _role_ | _fill in_ |
+See [`CONTRIBUTORS.md`](./CONTRIBUTORS.md) for the full contributor table.
 
-_(Max team size for this challenge is 3 participants.)_
+Team: Sunil Karki, Dishant Gupta, Harsha Vennapusa.
 
 ---
 
@@ -36,26 +32,18 @@ Physics-Informed Neural Networks (PINNs) solve PDEs by embedding the governing e
 - Expressivity and generalization
 - Sensitivity to circuit design choices (encoding, entanglement, depth, qubit count)
 
-**Benchmark PDE(s) selected:** _e.g. Burgers' equation / Heat equation / other CFD-related PDE — fill in once decided_
+**Benchmark PDEs implemented:**
+- 1D & 2D Burgers' equation (`src/burgers_1d/`, `src/burgers_2d/`)
+- 1D / 2D / 3D Heat equation (`src/heat_equation/`)
+- Lid-Driven Cavity flow (`src/lid_driven_cavity/`, with OpenFOAM validation in `src/openfoam_validation/`)
+- Boussinesq convection (`src/boussinesq/`)
+- Burgers CFD extended form (`src/burgers_cfd/`)
 
 ---
 
-## 4. Proposed Solution
+## 4. Methods & Tools
 
-_Describe your team's specific QAPINN architecture and experimental plan here. E.g.:_
-
-- Baseline classical PINN implementation for the chosen PDE
-- QAPINN variant with a variational quantum circuit inserted at [location in network]
-- Comparison framework across both models
-
----
-
-## 5. Methods & Tools
-
-**Frameworks:**
-- PennyLane / Qiskit (variational quantum circuits, simulators)
-- Classical ML framework (e.g. PyTorch / TensorFlow) for the PINN backbone
-- Explainable AI (XAI) techniques for comparing learning behavior between models
+**Frameworks:** PennyLane / Qiskit (variational quantum circuits, simulators); PyTorch (PINN backbone); custom XAI framework (Grad-CAM / saliency / PCA / Fourier / loss-landscape).
 
 **Areas of investigation covered:**
 - Data-encoding methods
@@ -66,68 +54,65 @@ _Describe your team's specific QAPINN architecture and experimental plan here. E
 - Model expressivity & generalization
 - Parameter reduction
 
-_(All quantum work is completed using simulators — no physical QPU access required.)_
+_(All quantum work uses simulators — no physical QPU access required.)_
 
 ---
 
-## 6. Results, Findings & Recommendations
-
-_To be completed as experiments progress. Recommended metrics to report:_
-
-- PDE residual error
-- Relative L2 error
-- Training time
-- Number of trainable parameters
-- Memory requirements
-- Explainability/interpretability metrics
-- Performance on unseen domains
-
----
-
-## 7. Limitations & Next Steps
-
-_Document known constraints (e.g. simulator scale limits, circuit depth vs. noise trade-offs, dataset scope) and what further work would extend the study._
-
----
-
-## 8. Sources & References
-
-See [`references.md`](./references.md) for full citations.
-
-Key resource: [BQP Challenge Document (WISER)](https://docs.google.com/document/d/1X4xGUgML3F0ZKSTy7G4qfpRp6xlghJrEY8CtPVjH-4o/edit?usp=sharing)
-
----
-
-## 9. Repository Structure
+## 5. Repository Structure
 
 ```
 wiser-2026-BQP/
-├── README.md          # this file
-├── docs/              # technical report, challenge notes, write-ups
-├── src/               # source code (PennyLane/Qiskit circuits, PINN models)
-├── results/           # figures, plots, benchmark outputs, presentation slides
-├── references.md      # citations and sources
+├── README.md                # this file
+├── CONTRIBUTORS.md          # team roles & contributions
+├── CITATION.cff             # machine-readable citation
 ├── LICENSE
-└── .gitignore
+├── .gitignore
+├── requirements.txt         # pip dependencies
+├── environment.yml          # conda alternative
+├── references.md            # citation notes (WIP)
+│
+├── docs/                    # technical report, presentation, methodology, writeups
+├── src/                     # Python source packages (one per experiment/PDE)
+├── notebooks/               # Jupyter notebooks (grouped by experiment)
+├── exp_and_results/             # checkpoints, training runs, OpenFOAM case, figures
+├── scripts/                 # PDF-report & notebook generators, utilities
 ```
 
-## 10. Required Deliverables Checklist
-
-- [ ] Technical report (~5–15 pages) — `docs/`
-- [ ] Source code — `src/`
-- [ ] Reproducibility instructions — below / `docs/`
-- [ ] Presentation slides — `results/`
-- [ ] Summary of key findings — this README / `docs/`
-- [ ] Recommendations for future research — this README / `docs/`
+See per-directory `README.md` files for details.
 
 ---
 
-## Reproducibility Instructions
-
-_Once code is added, document environment setup here, e.g.:_
+## 6. Reproducibility
 
 ```bash
 git clone https://github.com/NSPFD/wiser-2026-BQP.git
 cd wiser-2026-BQP
 pip install -r requirements.txt
+# or:  conda env create -f environment.yml && conda activate wiser-bqp-2026
+
+# open a notebook:
+jupyter notebook notebooks/burgers_1d/PINN_vs_QAPINN.ipynb
 ```
+
+---
+
+## 7. Required Deliverables Checklist
+
+- [x] Technical report — [`docs/FINAL/technical_report.pdf`](./docs/technical_report.pdf)
+- [x] Source code — [`src/`](./src/)
+- [x] Reproducibility instructions — above
+- [x] Presentation slides — [`docs/FINAL/final_presentation.pptx`](./docs/final_presentation.pptx)
+
+---
+
+## 8. Sources & References
+
+- Curated research library: [`references/`](./docs/references/)
+- Citation notes: [`references.md`](./references.md)
+- Challenge brief: [`docs/challenge_brief.pdf`](./docs/raw/challenge_brief.pdf)
+
+---
+
+## 9. License
+
+MIT — see [`LICENSE`](./LICENSE).
