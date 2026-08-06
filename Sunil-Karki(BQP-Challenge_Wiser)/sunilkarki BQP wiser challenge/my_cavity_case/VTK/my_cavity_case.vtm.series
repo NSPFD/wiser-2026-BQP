@@ -1,0 +1,11 @@
+{
+  "file-series-version" : "1.0",
+  "files" : [
+    { "name" : "my_cavity_case_0.vtm", "time" : 0 },
+    { "name" : "my_cavity_case_20.vtm", "time" : 0.1 },
+    { "name" : "my_cavity_case_40.vtm", "time" : 0.2 },
+    { "name" : "my_cavity_case_60.vtm", "time" : 0.3 },
+    { "name" : "my_cavity_case_80.vtm", "time" : 0.4 },
+    { "name" : "my_cavity_case_100.vtm", "time" : 0.5 }
+  ]
+}
